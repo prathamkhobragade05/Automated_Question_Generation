@@ -1,0 +1,44 @@
+py --version
+py -m pip --version
+#upgrade pip
+py -m pip install --upgrade pip
+
+#Install required Python packages
+
+#Complete installation in one command
+py -m pip install nltk spacy numpy pandas scikit-learn transformers==4.57.1 torch sentencepiece huggingface_hub accelerate PyMuPDF python-docx pypdf openpyxl
+#required download resoures seperately
+
+#NLTK – Natural Language Toolkit
+py -m pip install nltk 
+
+#NLTK resources download
+py -m nltk.downloader punkt
+py -m nltk.downloader punkt_tab
+py -m nltk.downloader stopwords
+py -m nltk.downloader averaged_perceptron_tagger_eng
+py -m nltk.downloader wordnet
+py -m nltk.downloader omw-1.4
+
+#spaCy – NLP processing and Named Entity Recognition
+py -m pip install spacy
+#spaCy English language model
+py -m spacy download en_core_web_sm
+
+#Scikit-learn – TF-IDF and machine learning
+py -m pip install scikit-learn
+
+#Transformers – Pretrained T5 model
+py -m pip install transformers==4.57.1
+
+#PyTorch – Deep learning framework
+py -m pip install torch
+
+#SentencePiece – T5 tokenizer dependency
+py -m pip install sentencepiece
+
+#Hugging Face Hub – Download pretrained models
+py -m pip install huggingface_hub
+
+#Accelerate – Model execution support
+py -m pip install accelerate
