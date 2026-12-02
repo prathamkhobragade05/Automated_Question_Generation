@@ -1,0 +1,43 @@
+AUTOMATED QUESTION GENERATION
+
+Input Paragraph:
+Python was developed by Guido van Rossum in 1991.
+Java was developed by James Gosling in 1995.
+C was developed by Dennis Ritchie in 1972.
+Artificial Intelligence is a branch of computer science.
+John McCarthy introduced the term Artificial Intelligence in 1956.
+Machine Learning is a subset of Artificial Intelligence.
+
+Answer: Guido van Rossum
+Question: Who developed Python in 1991?
+----------------------------------------
+Answer: 1991
+Question: When was Python developed by Guido van Rossum?
+----------------------------------------
+Answer: Java
+Question: What was developed by James Gosling in 1995?
+----------------------------------------
+Answer: James Gosling
+Question: Who developed Java in 1995?
+----------------------------------------
+Answer: 1995
+Question: When was Java developed by James Gosling?
+----------------------------------------
+Answer: Dennis Ritchie
+Question: Who developed C in 1972?
+----------------------------------------
+Answer: 1972
+Question: When was C developed by Dennis Ritchie?
+----------------------------------------
+Answer: Artificial Intelligence
+Question: What is a branch of computer science?
+----------------------------------------
+Answer: John McCarthy
+Question: Who introduced the term Artificial Intelligence in 1956?
+----------------------------------------
+Answer: 1956
+Question: When did John McCarthy introduce the term Artificial Intelligence?
+----------------------------------------
+Answer: Machine Learning
+Question: What is a subset of Artificial Intelligence?
+----------------------------------------

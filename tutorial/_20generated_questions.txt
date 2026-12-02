@@ -1,0 +1,27 @@
+Q1: Python was developed by ________ in 1991.
+Options: ['James Gosling', 'Dennis Ritchie', 'Java', 'Guido van Rossum']
+Answer: Guido van Rossum
+
+Q2: Python was developed by Guido van Rossum in ________.
+Options: ['1995', '1991', '1972']
+Answer: 1991
+
+Q3: ________ was developed by James Gosling in 1995.
+Options: ['Dennis Ritchie', 'Guido van Rossum', 'Java', 'James Gosling']
+Answer: Java
+
+Q4: Java was developed by ________ in 1995.
+Options: ['Dennis Ritchie', 'Java', 'James Gosling', 'Guido van Rossum']
+Answer: James Gosling
+
+Q5: Java was developed by James Gosling in ________.
+Options: ['1991', '1972', '1995']
+Answer: 1995
+
+Q6: C was developed by ________ in 1972.
+Options: ['Java', 'James Gosling', 'Dennis Ritchie', 'Guido van Rossum']
+Answer: Dennis Ritchie
+
+Q7: C was developed by Dennis Ritchie in ________.
+Options: ['1995', '1991', '1972']
+Answer: 1972
