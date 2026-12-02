@@ -12,7 +12,10 @@ The project also includes two final implementations of the Automated Question Ge
 - **AGQv2:** Generates questions automatically by reading context from a `.txt` file.
 
 The main objective is to generate meaningful questions from a given text using NLP techniques and a pre-trained T5 model.
-
+ ----------------------------------------
+| py -m pip install -r requirements.txt  |
+| py -m spacy download en_core_web_sm    |
+ ----------------------------------------
 ## 📂 Project Structure
 
 ```text
