@@ -1,0 +1,10 @@
+nltk
+spacy
+numpy
+pandas
+scikit-learn
+transformers==4.57.1
+torch
+sentencepiece
+huggingface_hub
+accelerate
